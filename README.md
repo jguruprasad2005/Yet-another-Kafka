@@ -5,7 +5,7 @@ A custom, distributed message broker built from scratch in Python. This project 
 
 ##  System Architecture
 
-![Architecture Diagram](https://github.com/jguruprasad2005/Yet-another-Kafka/blob/main/architecture.png) 
+![Architecture Diagram](architecture_diagram.png) 
 
 
 ## Core Features
